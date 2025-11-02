@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Авторизація - Moto_Gosha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Moto_Gosha</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="survey.html">Опитувальник</a></li>
+            <li><a href="login.html">Авторизація</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="login">
+        <h2>Авторизація</h2>
+        <form>
+            <label for="auth-email">Email:</label>
+            <input type="email" id="auth-email" name="auth-email" required placeholder="email@example.com">
+
+            <label for="password">Пароль:</label>
+            <input type="password" id="password" name="password" required minlength="6" placeholder="Мінімум 6 символів">
+
+            <button type="submit">Увійти</button>
+            <button type="reset">Очистити</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Moto_Gosha</p>
+</footer>
+
+<script>
+    const menuToggle = document.getElementById('mobile-menu');
+    const navList = document.getElementById('nav-list');
+    if(menuToggle && navList){
+        menuToggle.addEventListener('click', () => {
+            navList.classList.toggle('active');
+        });
+    }
+</script>
+
+</body>
+</html>
